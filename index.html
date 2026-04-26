@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pallob Paul Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: white;
+      scroll-behavior: smooth;
+    }
+
+    nav {
+      position: fixed;
+      width: 100%;
+      background: #1e293b;
+      padding: 15px;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      top: 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .btn {
+      margin-top: 20px;
+      background: #22c55e;
+      color: black;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .card {
+      background: #1e293b;
+      margin: 10px auto;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 400px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+    
+    .hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1000px;
+  width: 100%;
+  gap: 40px;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+}
+
+.hero-text h1 span {
+  color: #22c55e;
+}
+
+.hero-text h2 {
+  margin: 10px 0;
+  font-weight: normal;
+  color: #94a3b8;
+}
+
+.hero-text p {
+  margin: 15px 0;
+  line-height: 1.6;
+}
+
+.hero-buttons {
+  margin-top: 20px;
+}
+
+.btn {
+  background: #22c55e;
+  color: black;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.btn-outline {
+  border: 2px solid #22c55e;
+  color: #22c55e;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.hero-image img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #22c55e;
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 30px;
+  }
+}
+
+    .fade {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: 0.8s;
+    }
+
+    .fade.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header id="home" class="hero">
+  <div class="hero-content">
+
+    <div class="hero-text">
+      <h1>Hi, I'm <span>Pallob Paul</span></h1>
+      <h2>CSE Student & Future Software Engineer</h2>
+
+      <p>
+        I build software, explore algorithms, and aim to create impactful tech solutions.
+      </p>
+
+      <div class="hero-buttons">
+        <a class="btn" href="https://drive.google.com/uc?export=download&id=1TnRZHjTYp7XvpO7er5iGmXNwkBLSo9XN">Download CV</a>
+        <a class="btn-outline" href="#projects">View Projects</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="profile.jpg" alt="Profile Photo">
+    </div>
+
+  </div>
+</header>
+
+<section id="about" class="fade">
+  <h2>About Me</h2>
+  <p>
+    I am a Computer Science student passionate about data structures,
+    algorithms, and building real-world software.
+  </p>
+</section>
+
+<section id="skills" class="fade">
+  <h2>Skills</h2>
+  <div class="card">Python</div>
+  <div class="card">SQL</div>
+  <div class="card">AWS</div>
+  <div class="card">MS Office</div>
+</section>
+
+<section id="projects" class="fade">
+  <h2>Projects</h2>
+  <div class="card">🚧 Coming Soon...</div>
+</section>
+
+<section id="contact" class="fade">
+  <h2>Contact</h2>
+  <p>Email: pallobpaul240@gmail.com</p>
+  <p>Phone: 01973539724</p>
+</section>
+
+<script>
+  // Fade-in animation on scroll
+  const faders = document.querySelectorAll('.fade');
+
+  window.addEventListener('scroll', () => {
+    faders.forEach(el => {
+      const top = el.getBoundingClientRect().top;
+      if (top < window.innerHeight - 100) {
+        el.classList.add('show');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
